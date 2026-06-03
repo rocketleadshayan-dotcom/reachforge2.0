@@ -1,0 +1,11 @@
+2026-06-03 14:35:05 [info     ] Database ready
+2026-06-03 14:35:05 [info     ] Campaign scheduler started — runs every 5 minutes
+INFO:     127.0.0.1:56981 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "POST /brand-dna/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "POST /campaigns/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "POST /leads/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "POST /leads/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "POST /leads/campaign/b17afb2b-2e7d-4680-829b-f1fd7a9a1db7/add HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "GET /leads/campaign/b17afb2b-2e7d-4680-829b-f1fd7a9a1db7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56988 - "GET /analytics/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56991 - "GET /brand-dna/6a885655-be01-459f-9a7e-c28e461f0b63 HTTP/1.1" 200 OK
